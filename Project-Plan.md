@@ -70,3 +70,8 @@ This task is to show that it is possible to use Apache Drill to run SQL Queries 
 > In this part of the tutorial we should explain how to use indices to improve query response time.
 
 
+### Machine Learning
+
+### Streaming
+
+Full text search integration
