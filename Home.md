@@ -4,5 +4,6 @@ This project uses the [MusicBrainz Database](https://musicbrainz.org) database t
 
 
 * [Project Requirements](https://github.com/mapr-demos/mapr-music/wiki/Project-Requirements)
+* [Project Plan](https://github.com/mapr-demos/mapr-music/wiki/Project-Plan)
 
 
