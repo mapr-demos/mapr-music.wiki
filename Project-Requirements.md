@@ -1,7 +1,7 @@
-The goals of this project is to build a sample application that will help developers to create application on MapR Converged Data Platform. This application will leverage the [MovieLens](https://movielens.org/) dataset and will create a similar application.
+The goals of this project is to build a sample application that will help developers to create application on MapR Converged Data Platform. This application will leverage the [MusicBrainz](https://musicbrainz.org) dataset and will create a similar application.
 
 The sample code, and tutorial will cover the techniques used to:
-* create and design MapR-DB JSON tables to represent a Movie Catalog, Users, Rating and Recommendations
+* create and design MapR-DB JSON tables to represent a Music Catalog, Users, Rating and Recommendations
 * import existing data into MapR-DB JSON
 * expose the database using a REST API
 * developer a modern Web application at the top of the REST API
