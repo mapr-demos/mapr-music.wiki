@@ -1,8 +1,8 @@
-# MapR Movie Lens Project
+# MapR Music Project
 
-This project uses the Movie Lens database to explain how to develop an application with MapR Converged Data Platform.
+This project uses the [MusicBrainz Database](https://musicbrainz.org) database to explain how to develop an application with MapR Converged Data Platform.
 
 
-* [Project Requirements](https://github.com/mapr-demos/mapr-movielens/wiki/Project-Requirements)
+* [Project Requirements](https://github.com/mapr-demos/mapr-music/wiki/Project-Requirements)
 
 
