@@ -3,7 +3,7 @@ Currently, there are three core entities: [Release](#release), [Artist](#artist)
 
 ## Release
 Release document has the following structure:
-```
+```json
 {
     "_id": "",
     "name": "",
@@ -67,7 +67,7 @@ Release document has the following structure:
 ## Artist
 Artist document has the following structure:
 
-```
+```json
 {
     "_id": "",
     "name": "",
@@ -96,7 +96,7 @@ Artist document has the following structure:
 
 ## User
 User document has the following structure:
-```
+```json
 {
     "_id": "",
     "user_name": "",
