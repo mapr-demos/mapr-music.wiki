@@ -7,8 +7,8 @@ Release document has the following structure:
 {
     "_id": "",
     "name": "",
-    "artist_list": [ 
-        {
+    "artist_list": [ // Issue with queries
+        { 
             "artist_name": "",
             "artist_id": ""
         },
@@ -61,7 +61,8 @@ Release document has the following structure:
     "packaging": "",
     "language": "",
     "script": "",
-    "MBID": ""
+    "MBID": "",
+    "reviews" : [ // TO BE DEFINED  ]
 }
 ```
 ## Artist
