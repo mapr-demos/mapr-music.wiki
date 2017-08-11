@@ -1,5 +1,5 @@
 # Database Design
-Currently, there are three core entities: Release, Artist and User.
+Currently, there are three core entities: [Release](#release), [Artist](#artist) and [User](#user).
 
 ## Release
 Release document has the following structure:
