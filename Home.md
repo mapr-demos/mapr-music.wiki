@@ -7,3 +7,5 @@ This project uses the [MusicBrainz Database](https://musicbrainz.org) database t
 * [Project Plan](https://github.com/mapr-demos/mapr-music/wiki/Project-Plan)
 
 
+* [Minutes of Meeting](https://github.com/mapr-demos/mapr-music/wiki/Minutes-of-Meeting)
+
