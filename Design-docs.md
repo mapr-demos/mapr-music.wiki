@@ -7,7 +7,8 @@ Release document has the following structure:
 {
     "_id": "",
     "name": "",
-    "artist_list": [ // Issue with queries. Can't we query artist and access it's list of releases?
+    "artist_list": [ // Issue with queries.
+                    // Can't we query artist and access it's list of releases?
         { 
             "artist_name": "",
             "artist_id": ""
