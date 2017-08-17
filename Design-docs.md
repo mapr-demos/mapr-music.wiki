@@ -92,16 +92,7 @@ Artist document has the following structure:
     "ISNI": "",
     "MBID": "",
     "disambiguation_comment": "",
-    "releases": [
-        {
-            "release_id": "",
-            "release_cover_url": "",
-            "release_name": "",
-            "release_label": "",
-            "release_date": ""
-        },
-        ...
-    ]
+    "release_ids": [ "", "" ]
 }
 
 ```
